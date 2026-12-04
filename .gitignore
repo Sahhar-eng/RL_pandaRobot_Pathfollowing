@@ -1,0 +1,28 @@
+# Ignore everything
+*
+
+# Allow folders
+!*/
+
+# Simulink models
+!*.slx
+
+# MATLAB scripts
+!*.m
+!*.mlx
+
+# MATLAB data
+!*.mat
+!*.sldd
+
+# Solid geometry
+!*.STEP
+!*.step
+!*.STP
+!*.stp
+!*.STL
+!*.stl
+
+# Git configuration
+!.gitignore
+!.gitattributes
